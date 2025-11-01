@@ -1,0 +1,5 @@
+python -m pip install -r requirements.txt
+telegram==20.3
+python-telegram-bot==20.3
+logging
+telegram.ext
